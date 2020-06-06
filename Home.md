@@ -25,3 +25,9 @@ On a adjoufte à cet ouvrage l'Eloge de Mr. de Buffy qui fert d’introduction a
 Cet excellent Traitté a efté autrefois donné au public par Mr. de Dampmartin Procureur General du Duc
 
 * 4
+
+Duc d'Alençon, fous le titte de Bonheur de la Cour, mais comme le ftile en eftoie affés mauvais Mr. Sorel* l'a remis en meilleur langage & la redonné au public fous le titre de la Fortune de la Cour.
+
+II n’eft pas neceffaire de faire l’Eloge de ces quatre pieces, qui compofent le prefect recueil, ceux qui ne les connoiffent pas pourront en juger par eux-mefmes, s’ils ne veulent pas s’en rapporter au temoignage avantageux que Mr. Colomiez en rend, dans fa* Bibliotheque choifie, & ceux qui en connoiffent la beauté & le merite, ne feront pas, comme on croit, fachez de les trouver icy avec des Notes Hiftoriques, qui, quoique courtes, ne laiffent pas de faire connoiftre la plufpart des perfonnes illuftres dont il eft parlé dans cet Ouvrage.
+
+*Voyez fa Bibliotheque Françoife. pag, 414.
