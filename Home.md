@@ -1,3 +1,5 @@
+[[Home|Eloge]] 
+
 # MEMOIRES DE MARGUERITE DE VALOIS, REINE DE FRANCE ET DE NAVARRE, Auxquels on a ajoûté fon Eloge, celuy de Monfieur de Bussy & la fortune de la cour 1713 
 
 AVERTISSEMENT
@@ -32,4 +34,4 @@ II n’eft pas neceffaire de faire l’Eloge de ces quatre pieces, qui compofent
 
 *Voyez fa Bibliotheque Françoife. pag, 414.
 
-[Eloge](https://github.com/semi-automatique/MEMOIRES-DE-MARGUERITE-DE-VALOIS/wiki/Eloge)
+ [[Suivant|Eloge]]
