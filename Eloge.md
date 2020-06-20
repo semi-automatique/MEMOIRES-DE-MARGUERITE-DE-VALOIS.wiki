@@ -19,3 +19,10 @@ Pour apporter quelques exemples à manifefter combien la beauté de cette Reyne 
 Prophète Mahomet, qui demeurent fi aifes, fi efperdus, fi ravis, & tranfis, d’avoir veu une fi belle & fi fuperbe Mofquée, qu’ils ne veulent rien plus voir après, & fe fonç brufler les yeux par des baffins d’airin ardants, qu’ils en perdent la veüe, tant fubtillement le fçavent ils faire, difans qu’aprés celà rien ne le peut voir de plus beau, ny ne veulent plus rien voir après : ainfi difoit ce Polonnois de la beauté admirable de cette Princeffe, & certes fi les Polonnois ont efté ravis de telle admiration, il y en a bien eu d’autres : j’allegue Don Jean d'Auftriche, (lequel comme j’ay dit cy-devant parlant de luy) paffant par France,* ainfi fubtillement comme il fit, eftant arrivé à Paris, fçachant que ce foir fefaifoit un Bal folemnel au Louvre, le vint voir defguifé plus pour le fujet de la Reyne de Navarre, que pourtout autre, il eut moyen & loifir de la voir à fon aife danfer, menée par le Roy fon frère, comme d’ordinaire il le faifoit, & la contempla fort, l’admira, & puis l’exalta par deffus les beautés d'Espagne & d'Italie (deux Regions pourtant qui en font tres-fertiles) & dit ces mots en Efpagnol, Aunque la hermofura defta Reynafea mas divina que humana, es mas para perder y danar los hombres que falvarlos. Combien que la beauté de cette Reyne foit plus divine que humaine, elle eft plus pour perdre & damner les hommes que pour les fauver.
 
 * en 1576
+
+Peu de temps auffi après, il la vit ainfi qu’elle alla aux Bains du Liege,* & paffant à Namur, ce qui fut le comble des fouhaits de Don Jean, pour joüir d’une fi belle veüe, & alla au devant d’elle en fort grande & fuperbe magnificence Espagnole, & la receut comme fi c’euft efté la Reye Elizabeth fa Sœur, *du temps qu’elle vivoit fa Reyne, & Reyne d'Efpagne, & d’autant
+
+* en 1577
+
+* Voyez le Livre II des memoires de cette Reyne Marguerite.
+* 4
