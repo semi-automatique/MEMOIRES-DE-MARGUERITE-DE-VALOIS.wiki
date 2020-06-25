@@ -31,7 +31,7 @@ tant qu’il avoit efté fort ravy & fatisfait de la beauté de fon corps, il en
 
 Que la Conquefte d’une telle beauté valoit plus que celle d’un Royaume, & que bien-heureux feroient les Soldats qui pour la fervir pouroient mourir foubs fa Banniere.
 
-Il ne fe faut esbahir fi telles manières de gens, bien creés & gentils, trouvoient cette Princeffe fi belle, car j’ay veu aucuns Turcs lui font venus en Ambaffade devers nos Roys fes freres, tous Barbares qu'ils eftoient fe perdre en la contemplant, & dire que la pompe de leur grand Seigneur, quand il alloit à fa Mofquée, ou marchoit en fon Armée, n’eftoit fi belle à voir, comme la beaute de cette Reyne.
+Il ne fe faut esbahir fi telles manieres de gens, bien creés & gentils, trouvoient cette Princeffe fi belle, car j’ay veu aucuns Turcs lui font venus en Ambaffade devers nos Roys fes freres, tous Barbares qu'ils eftoient fe perdre en la contemplant, & dire que la pompe de leur grand Seigneur, quand il alloit à fa Mofquée, ou marchoit en fon Armée, n’eftoit fi belle à voir, comme la beaute de cette Reyne.
 
 Bref j’ay veu une infinité d’autres eftrangers que je fçay eftre venus en France & à la Cour exprez pour voir cette beauté, dont la renommée avoit paffé par toute l’Europe se difoient-ils.
 
