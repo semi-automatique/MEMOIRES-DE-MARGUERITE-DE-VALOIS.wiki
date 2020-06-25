@@ -36,7 +36,7 @@ Il ne fe faut esbahir fi telles manieres de gens, bien creés & gentils, trouvoi
 Bref j’ay veu une infinité d’autres eftrangers que je fçay eftre venus en France & à la Cour exprez pour voir cette beauté, dont la renommée avoit paffé par toute l’Europe se difoient-ils.
 
 
-Je vis une fois un galant Cavalier Napolitain qui eftoit venu à Paris à la Cour, & n’y trouvant point ladite Reyne , pour ce qu’elle eftoit en fon voyage des Bains, retarda fon retour de deux mois pour l’attendre, & 1a voir, & l'ayant veüe il dit ces mots.
+Je vis une fois un galant Cavalier Napolitain qui eftoit venu à Paris à la Cour, & n’y trouvant point ladite Reyne , pour ce qu’elle eftoit en fon voyage des Bains, retarda fon retour de deux mois pour l’attendre, & la voir, & l'ayant veüe il dit ces mots.
 
 D’autres fois la Princeffe de Salerne a remporté une telle reputation de fa beauté dans noftre
 
