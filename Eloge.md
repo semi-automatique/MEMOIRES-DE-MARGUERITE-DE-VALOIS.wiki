@@ -41,3 +41,11 @@ Je vis une fois un galant Cavalier Napolitain qui eftoit venu à Paris à la Cou
 D’autres fois la Princeffe de Salerne a remporté une telle reputation de fa beauté dans noftre
 
 * 5
+
+noftre ville de Naples, que l’eftranger qui abordoit & s’en retournoit fans voir ladite Princeffe, en racontant de fon voyage, fi on luy demandoit s’il avoit veu cette Princeffe, & refpondoit que non, on luy repliquoit qu’il n’avoit donc veu Naples. Mais femblablement fi à mon retour fans voir cette belle Princeffe, on m’eut demandé fi j’avois veu la France & fa Cour, encores que je l’euffe veüe,j’euffe peu bien dire que non, puifque je n'avois point veu cette Reyne, que je peux dire en eftre tout l’ornement et  l'enrichiffure; mais à cette heure l’ayant fi bien veüe & contemplée, je peux bien dire que j’ay veu toute la beauté du monde, & que noftre Princeffe de Salerne n’eftoît rien au prix de cette Reyne, maintenant je m’en vais tres content pour avoir joüy d’un fi bel afpect.
+
+Je vous laiffe donc à penfer combien vous autres François pouvez eftre heureux de voir tous les jours à vos aifes ce beau vifage, & de vous approcher de ce doux feu, qui de loing peut plus efchauffer & embrafer des poictrine froides, que toutes les autres de nos belles Dames ne fçauroient faire de pres, voilà |es propos que m’en tint un jour ce gentil Cavalier Napolitain.
+
+Un honnefte Gentil-homme François que je nommerois bien, voyant un jour cette belle Reyne en fon plus beau luftre, & plus haute & pompeufe majefté dans une Salle de Bal, ainfi que nous en devifions enfemble, me tint tels mots; Ah! fi le Sieur des Effars, qui en fes livres d'Amadis s’eft tant efforcé & peiné, à bien defcrire & richement reprefenter au monde la belle Nicquée, & fa gloire, eut veu de fon temps cette belle Reyne, il ne luy eut fallu emprunter tant de belles & riches paroles pour la dé
+
+* 6
