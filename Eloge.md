@@ -54,7 +54,7 @@ Dépeindre & la monftrer fi belle; mais il luy eu fuffi à dire (feulement que c
 
 * 7
 
-de fes plaifirs & gentilleffes ; car il n'y a rien qui dépite pluftoft une belle Dame en perfection, quand on luy dit qu’elle & fa pareille, on qui la furpaffe.
+de fes plaifirs & gentilleffes ; car il n'y a rien qui dépite pluftoft une belle Dame en perfection, quand on luy dit qu’elle & fa pareille, ou qui la furpaffe.
 
 Or notez que fi noftre Reyne eftoit toute belle de foy & de fa nature, elle fe fcavoit fi bien habiller, & fi curieufement & richement accommoder, tant pour le corps que de la tefte, que rien n’y reftoit pour la rendre en fa pleine perfection.
 
