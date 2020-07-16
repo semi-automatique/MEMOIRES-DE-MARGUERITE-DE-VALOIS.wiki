@@ -69,3 +69,11 @@ jour fa fille de s’habiller le plus pompeusement,& à fon plus beau & fuperbe 
 Cette belle Reyne en quelque façon qu’elle s’habillaft fuft à la Françoife avec fon chaperon, fuft en fimple efcoffion , fuft avec fon grand voile, fut avec un bonnet, on ne pouvoit dire que luy feoit le mieux, ny quelle façon la rendoit plus belle, plus admirable, & plus
 
 * 9
+
+plus agreable ; tant en toutes ces façons fefçavoit elle bien accommoder, toufiours y adjouftant quelque invention nouvelle, non commune & nullement imitable, ou fi d’autres Dames à fon patron s’y vouloient former d'en approchoient nullement, ainfi que je l’ay remarqué mille fois. Je l'ay veue quelquesfois & d’autres avec moy veftuë d’une robe de fatin blanc avec force clinquans, & un peu d'incarnadin meflé avec un voile de crefpe tanné, un gaze à la Romaine jetté fur fa tefte comme negligemment: mais jamais rien ne fut fi beau, & quoiqu'on die des Deeffes du temps paffé & des Emperieres, comme nous les voyons par leurs medailles antiques pompeufement accouftrées ne paroiffoient que chambrieres au prix d’elle.
+
+J'ay veu fouvent contention entre plufieurs de nous autres courtifans quel habillement luy étoit plus propre & mieux feant, & qui l'embelliffoit le plus : enfin chacun en difoit fon advis, quant à moy pour la parure la mieux feante que je luy ay jamais veu felon mon advis, & felon d’autres auffi, ce fut un jour que la Reyne Mere fit un feftin aux Thuilleries aux Polonnois, elle s’eftoit veftuë d’une robe de velours incarnat d'Efpagne fort chargée de clinquant, & d'un bonnet de mefme velours tant bien dreffé de plumes & pierreries que rien plus, elle parut fi belle ainfi, comme luy fut dit auffi, que depuis elle le reporta fouvent, & s’y fit peindre, de forte, qu'entre toutes fes diverfes peintures celle-là remporte fur toutes les autres, ainfi que l'on en peut voir encore la peinture; car il s'en trouve affez de belles, & fur icelles en juger.
+
+Lors qu'elle parut ainfi parée dans les Thuilleries, je dis à Monfieur de Ronfard qui eftoit prés
+
+* 10
