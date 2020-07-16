@@ -77,3 +77,5 @@ J'ay veu fouvent contention entre plufieurs de nous autres courtifans quel habil
 Lors qu'elle parut ainfi parée dans les Thuilleries, je dis à Monfieur de Ronfard qui eftoit prés
 
 * 10
+
+![Portrait de Marguerite de Valois vers 1572](https://p7.storage.canalblog.com/72/55/291893/13940152_p.jpg)
