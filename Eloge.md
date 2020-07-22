@@ -79,3 +79,15 @@ Lors qu'elle parut ainfi parée dans les Thuilleries, je dis à Monfieur de Ronf
 * 10
 
 ![Portrait de Marguerite de Valois vers 1572](https://p7.storage.canalblog.com/72/55/291893/13940152_p.jpg)
+
+prés de moy, dites le vray Monfieur, ne vous femble-il pas voir cette belle Reyne en tel appareil paroiftre comme la belle aurore quand elle vient à naiftre avant le jour avec fa belle face, & leur accouftrement ont beaucoup de fimpathie & reffemblance ? Monfieur de Ronfard me l’advoüa, & fur cette comparaifon (qu'il trouva fort belle) il en fit un tres-beau Sonnet, qu’il me donna, que je voudrois avoir donné beaucoup, & l’avoir pour l’inferer ici.
+
+Je vis auffi cette belle grande Reyne aux premiers Eftats à Blois, * le jour que le Roy fon frere fit fon harangue,* veftuë d’une robe d’orangé & noir, mais le champ eftoit noir avec force clinquante, & son grand voile de majefté,qu'eftant affifte à fon rang elle se monftra fi belle & fi agreable, que je j'oüis dire à plus de trois cents perfonnes de l'assemblée, qu'ils s'eftoient plus advifez & ravis à la contemplation d'une fi divine beauté, qu'à l'ouïe des graces & beaux propos du Roy fon frere, encor qu'il eut dit & harrangué des mieux. Je l'ay veu auffi s'habiller quelques fois avec fes cheveux naturels, fans y ajouter aucun artifice de perruque, & encores qu'ils fuffent fort noirs, les ayant empruntez du Roy Henry fon pere, elles les fçavoit fi bien tortiller, frifer & accommoder, en imitation de la Reyne d'Efpagne fa Soeur, qui ne s'accomodoit gueres mieux que des fiens, & noirs à l’Efpagnolle; que telle coiffure & parure luy feoit auffi bien ou mieux que toute autre que ce fuft. Voilà que c’eft d’un naturel beau qui furpaffe tout artifice tel foit-il, & pourtant elle ne s’y plaifoit gueres, & peu fouvent s’en accommodoit, fi non de perruques bien gentiment façonnées.
+
+* en 1576
+
+* Cette Harangue fe trouve dans l'Histoire de ce Roy par Mathieu, pag.438.
+
+Bref je n’aurois jamais fait, fi je voulois defcrire fes parures & fes formes de s’habiller aufquel-
+
+* 11
