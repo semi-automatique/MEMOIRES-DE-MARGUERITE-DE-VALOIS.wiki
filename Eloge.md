@@ -91,3 +91,11 @@ Je vis auffi cette belle grande Reyne aux premiers Eftats à Blois, * le jour qu
 Bref je n’aurois jamais fait, fi je voulois defcrire fes parures & fes formes de s’habiller aufquel-
 
 * 11
+
+aufquelles elle fe montrait plus belle, car elle en changeoit de fi diverfes, que toutes luye eftoient bien-feantes, belles & propres, fi que la nature, fit l’art faifoient à l'envy à qui la rendrait plus belle. Ce n’eft pas tout, car fes beaux accouftremens & belles parures n’oferent jamais entreprendre de couvrir fa belle gorge, ny fon beau fein, craignant de faire tort à la veüe du monde qui fe paiffoit fur un fi bel objet, car jamais n'en fut veüe une fi belle, ny fi blanche, fi pleine, ny fi charnüe qu’elle monftroit, & fi defcouverte que la plufpart des courtifans en mouroient, voire les Dames que j’ay veües aucunes de fes plus confidentes & privées avec fa licence la baifer par un grand raviffement.
+
+Il me fouvient qu’un honnefte gentilhomme nouveau venu à la Cour qui ne l’avoit jamais veuë, lors qu’il l’apperceut, me dit ces mots : je ne m’eftonne pas fi vous autres Meffieurs vous aimez tant à la Cour, car quand vous n’y auriez autre plaifir tous les jours que de voir cette belle Princeffe, vous en avez autant que fi vous eftiez en un Paradis terreftre.
+
+Les Empereurs Romains de jadis pour plaire au peuple, & leur donner plaifir, leur exhiboient des jeux & des combats parmy leurs theatres : mais pour donner plaifir au peuple de France, & gaigner fon amitié, il ne faudrait que leur reprefenter & faire voir fouvent cette Reyne Marguerite pour fe plaire & refioüir en la contemplation d’un fi divin vifage, qu’elle ne cachoit gueres d’un mafque comme toutes les autres Dames de noftre Cour, car la plûpart du temps elle alloit le vifage defcouvert; & un jour de Pafques fleuries à Blois, eftant encor Madame & Sœur du Roy, (mais lors fe traittoit
+
+* 12
