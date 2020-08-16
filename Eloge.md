@@ -110,3 +110,11 @@ be, & en prendre une autre. Ce n’eft pas tout, car eftant en Proceffion, march
 Lors que la Reyne fa mere l’emmena de la Cour pour aller trouver fon mary en Gafcogne, je vis quafi tous les courtifans regretter fon defpart comme fi une grande calamité leur fut tout à coup tombée fur la tefte. Les uns difoient la Cour eftre veufve de fa beauté; les autres la Cour eft fort obfcure, elle a perdu fon Soleil ; d’autres qu'il fait noir à la Cour, il n’y a plus de flambeau ; d’autres repartoient nous avions bien à faire que la Gafcogne nous vint gafconner & ravir noftre beauté deftinée pour
 
 * 14
+
+pour embellir la France, & la Cour, & l’hoftel du Louvre, Fontainebleau, faint Germain & autres belles places de nos Roys, pour la loger à Pau, ou à Nerac, demeures bien diffemblables les unes des autres; d’autres difoient cela eft fait, la Cour & la France ont perdu la plus belle fleur de leur guirlande.
+
+Bref on n’oyoit de toutes parts refonner que tels & autres pareils petits mots fur ce defpart, moitié de dépit, de colere, de moitié de trifteffe, & encore que la Reyne Loüife de Lorraine y fut reftée, qui eftoit une tres-belle & fage Princeffe & vertueufe, de laquelle j’efpere en parler dignement en fon lieu, mais parce que de longue main la Cour avoit accouftumé une fi belle veuë, ne fe pouvoit engarder de la regretter, & proférer de telles paroles, & plufieurs y eut il qui cuiderent tuer Monfieur de Duras de dépit, qui l’eftoit venue quérir de par le Roy de Navarre fon Maiftre, comme je le fçay. Un de ces ans vindrent nouvelles de la Cour qu’elle eftoit morte en Auvergne n’y avoit pas huit jours. Il y eut quelqu’un qui rencontra là deffus & dit, il n’en eft rien, car depuis ce temps il a fait trop beau & clair au Ciel, que fi elle fut morte nous euffions veu efclipfe de Soleil pour la grande fimpathie que ces deux Soleils ont enfemble, & n’euffions rien veu qu’obfcurités & nuages.
+
+C’eft affez, ce me femble, parlé de la beauté de fon corps, encor que le fujet en foit fi ample qu’il meriteroit une decade, toutesfois j’efpere d’en parler encor ailleurs, mais il faut dire quelque chofe de fa belle ame, qui eft fi bien logée en fi beau corps, & fi l’a portée belle dez fa naiffance, elle l’a fçeu bien garder & entretenir ; car elle fe plaift fort aux lettres, & à la lecture, & ayant efté jeune & en fon âge par-
+
+* 15
