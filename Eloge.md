@@ -118,3 +118,11 @@ Bref on n’oyoit de toutes parts refonner que tels & autres pareils petits mots
 C’eft affez, ce me femble, parlé de la beauté de fon corps, encor que le fujet en foit fi ample qu’il meriteroit une decade, toutesfois j’efpere d’en parler encor ailleurs, mais il faut dire quelque chofe de fa belle ame, qui eft fi bien logée en fi beau corps, & fi l’a portée belle dez fa naiffance, elle l’a fçeu bien garder & entretenir ; car elle fe plaift fort aux lettres, & à la lecture, & ayant efté jeune & en fon âge par-
 
 * 15
+
+parfait : auffi peut-on dire d'elle que c'eft la Princeffe, voire la Dame qui foit au monde la plus éloquente & la mieux difante, qui a le plus-bel air de parler, & le plus agréable qu’on fçauroit voir. Lors que les Polonnois, (comme j’ay dit cy-devant) luy vindrent faire la reverence , il y eut 1'Evefque de Cracovie le principal, ou le premier de l'ambaffade qui fit la harangue pour tous, & en Latin, car il eftoit un fçavant « fuffifant Prelat ; la Reyne luy refpondit fi pertinemment & eloquemment, fans s’aider d’aucun truchement, ayant fort bien entendu & compris fon harangue, que tous en entrèrent en fi grande admiration, que d’une voix ils l’appellerent une feconde Minerve ou Deeffe d'eloquence.
+
+Lorsque la Reyne la mere la mena vers le Roy fon mary, comme j’ay déjà dit, elle fit fon entrée à Bourdeaux comme de raifon, «fiant fille & Sœur du Roy, & femme du Roy de Navarre premier Prince du fang, & gouverneur de Guyenne, la Reyne fa mere le voulut ainfi, car elle l’aimoit & l’eftimoit fort : fon entrée fut belle, non tant pour les magnificences & fomptuofitez qu’on luy fit, & dreffa, mais pour voir entrer en triomphe la plus belle & accomplie Reyne du monde, montée fur une belle hacquenée blanche harnachée fort fuperbement, & elle veftuë toute d’orangé & de clinquant fi fomptueufement que rien plus, laquelle le monde ne fe pouvoir affez iaouler de voir, la regarder, l’admirer & l’exalter jufques au Ciel.
+
+Avant qu’entrer, les Eftats de la ville luy vindrent faire la reverence, & luy offrir leurs moyens & puîffances, & la haranguer aux Chartreux, comme eft la couftume. Monfieur de Bordeaux parole pour le Clergé, Mon-
+
+* 16
