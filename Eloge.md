@@ -126,3 +126,12 @@ Lorsque la Reyne la mere la mena vers le Roy fon mary, comme j’ay déjà dit, 
 Avant qu’entrer, les Eftats de la ville luy vindrent faire la reverence, & luy offrir leurs moyens & puîffances, & la haranguer aux Chartreux, comme eft la couftume. Monfieur de Bordeaux parole pour le Clergé, Mon-
 
 * 16
+
+Monfieur le Marefchal de Biron, comme Maire & avec la robe de Maire, pour le corps de la ville, & comme Lieutenant General fit la fienne aprés, & Monfieur Largebafton premier Prefident, pour la Cour : elle leur refpondit à tous les uns après les autres, car je le vis eftant prez d’elle fur l'Efchafaut par fon commandement, fi éloquemment, fi fagement & fi promptement, & avec telle grâce & Majefté, mefme à un chacun, par un tel changement de paroles fans reïterer les premières ny les fecondes, fur un mefme fujet pourtant, qui eft chofe à remarquer, que je vis le foir ledit Sieur Prefident qui me vint dire, & à d’autres en la chambre de la Reyne, qu’il n’avoit jamais oüy mieux dire en fa vie quiconque fuft ; car il s’entendoit en telles merceries, & que bien fouvent il avoit eu cet honneur d’avoir oüy parler les Reynes Marguerite & Jeanne,* qui l’avoient precedée en telles ceremonies que celles-là, & que pour avoir efté de leur temps deux bouches d’or des plus difertes de la France (ainfi m’ufa-il de ces mots) mais n’approchoient elles rien de l’eloquence de cette derniere Reyne Marguerite, & qu’elles n’eftoient que novices & apprentives auprez d’elle, & que vrayement elle eftoit fille de mere.
+
+
+* Marguerite de Valois Soeur du Roy François I. de laquelle Brantome a fait l’éloge Jeanne d'Albret.
+
+Je le dis à la Reyne fa mere par après ce que m’avoit dit ledit Prefident, qui en fut fi aife que rien plus, & elle me dit qu’il avoit raifon de le croire & le dire, car encores qu’elle fut fa fille elle pouvoit dire fans mentir, que c’eftoit la plus accomplie Princeffe du monde, & qui difoit ce qu'elle vouloit & des mieux. De mefme je l’ay veu dire à force Ambaffadeurs, & à grands Seigneurs eftrangers, quand ils avoient parlé à elle, ils s’en partoient d'avec
+
+* 17
