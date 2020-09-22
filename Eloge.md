@@ -135,3 +135,13 @@ Monfieur le Marefchal de Biron, comme Maire & avec la robe de Maire, pour le cor
 Je le dis à la Reyne fa mere par après ce que m’avoit dit ledit Prefident, qui en fut fi aife que rien plus, & elle me dit qu’il avoit raifon de le croire & le dire, car encores qu’elle fut fa fille elle pouvoit dire fans mentir, que c’eftoit la plus accomplie Princeffe du monde, & qui difoit ce qu'elle vouloit & des mieux. De mefme je l’ay veu dire à force Ambaffadeurs, & à grands Seigneurs eftrangers, quand ils avoient parlé à elle, ils s’en partoient d'avec
 
 * 17
+
+vec elle tous confondus d'un fi beau dire.
+
+Je luy ay veu fouvent faire de fi beaux discours, fi graves & fi fententieux, que fi je les pouvois bien mettre au net & au vray ici par efcrit, j'en ferois ravir & efmerveiller le monde, mais il ne me feroit poffible, ny à quîconque foit de pouvoir les redire, tant ils font inimitables.
+
+Or fi elle eft grave & pleine de majefté & éloquente en fes hauts difcours & ferieux, elle a bien autant de gentille grâce à rencontrer de bons & plaifants mots, & brocarder fi gentiment, & donner les traits & la venuë, que fa compagnie eft plus agréable que toute autre du monde; car encore qu’elle pique & brocarde quelqu’un, cela eft fi à propos & fi bien dit, qu’il n'eft poffible de s’en fafcher, mais encore bien aife.
+
+De plus fi elle fçait bien parler, elle fçaît autant bien efcrire, fes belles lettres que l’on peut voir d’elle le manifeftent affez , car ce font les plus belles, les mieux couchées, foit pour eftre graves, que pour eftre familières, qu’il finit que tous les grands efcrivains du paffé & de noftre temps fe cachent, & ne produifent les leurs quand les fiennes comparoiftront, qui ne font que chanfons auprès des fiennes, il n’y a nul qui les voyant ne fe mocque du pauvre Ciceron avec les fiennes familières, & qui en pourroit faire un recueil & d’elle & de fes difcours, ce feroient autant d’efcoles' &  d’apprentiffages pour tout le monde, dont ne s’en faut esbahir, car de foy elle a l’efprit bon & prompt, un grand entendement fage & folide; bref elle eft vraye Revue en tout, qui meriteroit de régir un grand Royaume, voire un Empire : fur quoy je feray cette digreffion ; dautant quelle fait à noftre fujet.
+
+* 18
