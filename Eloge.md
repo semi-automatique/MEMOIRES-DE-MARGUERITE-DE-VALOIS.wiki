@@ -145,3 +145,17 @@ Or fi elle eft grave & pleine de majefté & éloquente en fes hauts difcours & f
 De plus fi elle fçait bien parler, elle fçaît autant bien efcrire, fes belles lettres que l’on peut voir d’elle le manifeftent affez , car ce font les plus belles, les mieux couchées, foit pour eftre graves, que pour eftre familières, qu’il finit que tous les grands efcrivains du paffé & de noftre temps fe cachent, & ne produifent les leurs quand les fiennes comparoiftront, qui ne font que chanfons auprès des fiennes, il n’y a nul qui les voyant ne fe mocque du pauvre Ciceron avec les fiennes familières, & qui en pourroit faire un recueil & d’elle & de fes difcours, ce feroient autant d’efcoles' &  d’apprentiffages pour tout le monde, dont ne s’en faut esbahir, car de foy elle a l’efprit bon & prompt, un grand entendement fage & folide; bref elle eft vraye Revue en tout, qui meriteroit de régir un grand Royaume, voire un Empire : fur quoy je feray cette digreffion ; dautant quelle fait à noftre fujet.
 
 * 18
+
+Lors que le mariage d’elle fut accordé à Blois & du Roy de Navarre, où il y eut affez de difficultez que la Reyne Jeanne faifoit, bien différente d’alors, qu’elle efcrit à ma mere* qui eftoit la Dame d’honneur, malade en fa maifon, j’ay veu ladite lettre efcrite de fa main, au threfor de noftre maifon, & dit ainfi :
+
+* Anna de Vivonne.
+
+MA GRANDE AMIE,
+
+Pour vous refioûir & prendre fanté des bonnes nouvelles que le Roy mon mary * m'a mandé, qu'eft comme ayant pris la hardieffe de demander au Roy Madame fa jeune fille pour mon fils, la luy accorde, dont je ne vous en veux cele l'aife que j'en ay.
+
+* Antoine de Bourbon Roy de Navarre mary de Jeanne d’Albret qui écrit cette lettre, eft mort eu 1562, & le mariage du Roy leur fils ne s'étant fait qu’en 1572, il faut que cette lettre s'entende d'une demande anterieure a la conclufion qui s'en fit à Blois.
+
+Il y a bien à discourir là deffus, il y eut donc lors de cet accord une Dame de la Cour que je ne nommeray point, auffi fotte qu'il en fut de fa portée ; eftant la Reyne Mere le foir retirée à fon coucher, elle s’enquit à fes Dames fi elles avoient veu fa fille, & qu’elle joye elle montrait de l’accord de ce mariage : cette Dame fotte, & qui n’avoit encore gueres veu fa Cour, s’advança la première, & dit, comment Madame ne ferait-elle joyeufe d'un tel « mariage, puis qu’elle en Vient à la Couronne, & eft en terme d’eftre poffible Reyne de France, fi elle efcheoit au Roy fon mary prétendu comme il fe peut faire un jour. La Reyne oyant un fi fot mot,luy dit mamie vous eftes une grande fotte, j’aimerois mieux que vous fuffiez crevée de cent mille morts, que fi voftre fotte Prophétie effoit jamais accomplie, pour la longue vie & la longue profperité que je fouhaitte au Roy & à tout le refte de mes enfans. Sur quoy il y eut une grande Dame affez familière avec elle qui luy répliqua, mais Mada- 
+
+* 19
