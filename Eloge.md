@@ -167,3 +167,87 @@ La Reyne fit refponfe, encore que j’aime bien cette fille, je penfe que quand 
 Or fi par abolition de la Loy Salique dit encores la Reyne, le Royaume venoit à ma fille par fon jufte droit, comme auffi d’autres Royaumes tombent en quenouille, certes ma fille eft bien auffi capable de regner, ou plus que beaucoup d’hommes & Roys que je fçay, : qui ont efté, & crois-je que fon regne feroit beau, & le rendrait pareil à celuy au Roy fon grand Pere, car elle a un grand efprit & des grandes vertus pour ce faire ; là deffus elle alla dire que c’eftoit un grand abus que cette Loy Salique, & qu’elle avoit oüy dire à Monfieur 
 
 * 20
+
+fieur le Cardinal de Lorraine qu’alors qu’il 
+
+arrefta avec les autres deputez à l’Abbaye de 
+
+Cercamp, la paix entre les deux Roys,venant à
+
+
+
+
+
+foudre quelque point de la Loy Salique qui 
+
+touchoit la fucceffion des femmes au Royaume 
+
+de France, il y eut Monfieur le Cardinal 
+
+de Granvelle, autrement dît d'Arras qui en 
+
+rabroüa fort Monfieur le Cardinal de Lorraine, 
+
+lui difant que c’étoit des vrais abus que noftre
+
+Loy Salique, * & qu’il luy en creva l’œil, 
+
+& que c’eftoient de vieux refveurs &croni-queurs 
+
+qui l’avoient ainfi efcrit, fans fçavoir 
+
+pourquoy, & l’ont fait ainfi accroire, & qu’elle 
+
+ne fut jamais faite ny portée en France ; 
+
+mais que c’eftoit une couftume que les François 
+
+de main en main s’eftoient entredonnez,
+
+& avoient introduite, qui n’eft nullement jufte 
+
+& par confequent violable ; voilà ce qu’en
+
+dit la Reyne Mere, & quand tout eftdit, ce 
+
+fut Pharamond comme la plufpart tiennent,
+
+qui l’apporta de fon pays & l’introduifit;ce
+
+que nous ne devrions obferver, puis que c’eftoit 
+
+un Payen,& d’aller fi eftroitement garder
+
+parmy nous autres Chreftiens les Loix 
+
+d’un Payen, c’eft offenfer grandement Dieu. 
+
+Il eft vray que la plufpart de celles que nous
+
+avons, nous les tenons des Empereur Payens, 
+
+mais auffi celles qui font faintes , juftes &
+
+equitables, comme de vray il y en a force, &
+
+la plufpart font telles, mais cette-cy Salique 
+
+de Pharamond elle eft înjufte , & contre la 
+
+Loy de Dieu; car il eft dit au vieux Tefta-ment,
+
+& au 25. Chapitre des Nombres, Les 
+
+enfans mafles fuccederont premièrement, 
+
+puis en leur defaut les filles. Cette fainte Loy 
+
+veut les filles hériter après les mafles. encor 
+
+quand on prendroit bien au pied de l’Efcriture 
+
+cette Loy Salique il n’y auroit pas fi grand mal
+
+comme 
+
+* 21
