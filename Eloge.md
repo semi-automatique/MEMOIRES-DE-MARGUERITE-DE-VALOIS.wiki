@@ -199,4 +199,8 @@ filles. Cette fainte Loy veut les filles hériter après les
 mafles. encor quand on prendroit bien au pied de l’Efcriture
 cette Loy Salique il n’y auroit pas fi grand mal comme
 
+* Elle eft femblable à celle d‘Allemagne qui rend les fiefs
+  mafculins.Brantôme auroit bien fait du ne pas agiter cette
+  queftion qui eftoie fort au deffus de fes lumières.
+
 * 21
